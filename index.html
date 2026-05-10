@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Coffee — Искусство идеального вкуса</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">AROMA</div>
+            <ul>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+                <li><a href="#contact" class="btn-small">Заказать</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Пробудите свои чувства</h1>
+            <p>Свежеобжаренный кофе из лучших плантаций мира с доставкой к вашему порогу.</p>
+            <a href="#catalog" class="btn">Выбрать свой вкус</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Почему выбирают нас?</h2>
+        <div class="features">
+            <div class="feature">
+                <div class="icon">☕</div>
+                <h3>Свежая обжарка</h3>
+                <p>Обжариваем зерна непосредственно перед отправкой.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🌍</div>
+                <h3>Прямые поставки</h3>
+                <p>Работаем напрямую с фермерами Эфиопии, Бразилии и Колумбии.</p>
+            </div>
+            <div class="feature">
+                <div class="icon">🚚</div>
+                <h3>Быстрая доставка</h3>
+                <p>Доставим ваш заказ в течение 24 часов по городу.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalog" class="catalog">
+        <h2>Наш ассортимент</h2>
+        <div class="products">
+            <div class="product-card">
+                <div class="product-img" style="background-color: #3d2b1f;"></div>
+                <h3>Ethiopia Yirgacheffe</h3>
+                <p>Цветочные ноты, цитрусовая кислинка, легкое тело.</p>
+                <span class="price">850 ₽</span>
+                <button class="btn-buy">В корзину</button>
+            </div>
+            <div class="product-card">
+                <div class="product-img" style="background-color: #2c1e16;"></div>
+                <h3>Brazil Santos</h3>
+                <p>Классический вкус с нотами шоколада и орехов.</p>
+                <span class="price">720 ₽</span>
+                <button class="btn-buy">В корзину</button>
+            </div>
+            <div class="product-card">
+                <div class="product-img" style="background-color: #4e3629;"></div>
+                <h3>Colombia Supremo</h3>
+                <p>Сбалансированный вкус с карамельной сладостью.</p>
+                <span class="price">790 ₽</span>
+                <button class="btn-buy">В корзину</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>Оставить заявку</h2>
+            <form id="coffee-form">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Ваш телефон" required>
+                <select>
+                    <option value="">Выберите сорт</option>
+                    <option value="ethiopia">Ethiopia Yirgacheffe</option>
+                    <option value="brazil">Brazil Santos</option>
+                    <option value="colombia">Colombia Supremo</option>
+                </select>
+                <button type="submit" class="btn">Заказать сейчас</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Aroma Coffee. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
